@@ -1,0 +1,23 @@
+MAUI & NICA - app installabile per Android
+
+Come pubblicarla gratis (5 minuti):
+
+OPZIONE A - Netlify Drop (la più semplice)
+1. Dal computer apri https://app.netlify.com/drop
+2. Trascina dentro TUTTA la cartella "maui-e-nica-app" (quella con index.html).
+3. Netlify ti dà un indirizzo https://....netlify.app
+
+OPZIONE B - GitHub Pages
+1. Crea un repository pubblico su GitHub e carica tutti i file della cartella.
+2. Settings > Pages > Branch: main / root > Save.
+3. Dopo un minuto l'indirizzo è https://TUONOME.github.io/NOMEREPO/
+
+Installazione sul telefono Android:
+1. Apri l'indirizzo con Chrome.
+2. Menu (tre puntini) > "Installa app" (o "Aggiungi a schermata Home").
+3. L'icona di Maui e Nica compare tra le app: si apre a schermo intero
+   e funziona anche senza internet dopo il primo avvio.
+
+Abbai originali: nel gioco vai su OPZIONI > Abbai originali > CARICA
+e scegli il file audio registrato col telefono (va bene .m4a, .mp3, .ogg, .wav).
+Il silenzio all'inizio e alla fine viene tagliato da solo.
