@@ -1,24 +1,46 @@
 {
+ "id": "./?app=mauinica-costa",
  "name": "Maui & Nica – Avventura sulla costa",
- "short_name": "Maui & Nica",
+ "short_name": "Maui Costa",
+ "description": "Platform game con i cani Maui e Nica sulla costa",
+ "lang": "it",
  "start_url": "./",
  "scope": "./",
  "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
  "orientation": "landscape",
  "background_color": "#1b1424",
  "theme_color": "#1b1424",
+ "categories": [
+  "games"
+ ],
  "icons": [
   {
    "src": "icon-192.png",
    "sizes": "192x192",
    "type": "image/png",
-   "purpose": "any maskable"
+   "purpose": "any"
   },
   {
    "src": "icon-512.png",
    "sizes": "512x512",
    "type": "image/png",
-   "purpose": "any maskable"
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
   }
  ]
 }

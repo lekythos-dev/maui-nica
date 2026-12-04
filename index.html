@@ -1246,7 +1246,7 @@ function loop(now){acc+=Math.min(.1,(now-last)/1000);last=now;while(acc>=1/60){u
 setScreen('title');requestAnimationFrame(loop);
 window.ART={get ctx(){return ctx;},cv,drawCrab,drawBird,drawCat,drawBee,drawUrchin,drawBone,drawHeart,drawBall,drawCookie,drawStarShape,drawCrate,drawSpringV,drawHydrant,drawHouse,drawSign,drawDigSpot,drawCar,drawBoat,drawRope,drawHat,drawDeco,makeTiles,makeMid,THEMES,blob,circ,OL,starPath,shade,grad};
 window.DBG={startLevel:i=>{startLevel(i);},get G(){return G;},IN,press,go,setScreen,get scr(){return scr;},SAVE,set coop(v){coop=v;},update,swapDog,action};
-try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}
+try{if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')&&!/claude/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}
 }
 </script>
 </body>
